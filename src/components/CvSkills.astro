@@ -1,0 +1,98 @@
+---
+// Mirrors ~/Work/NikolasPsaroudakisCV/src/components/CvSkills.tsx.
+import type { CvSkillsData } from '../types/cv';
+
+interface Props {
+  dataProp?: CvSkillsData;
+}
+
+const { dataProp = { label: 'Skills', groups: [] } } = Astro.props;
+---
+<section class="cv-skills">
+  <h2 class="rail-label">{dataProp.label}</h2>
+  <dl>
+    {dataProp.groups.map((group) => (
+      <div class="row">
+        <dt class="group">{group.label}</dt>
+        <dd class="items">
+          {group.items.map((item) => <span class="item">{item}</span>)}
+        </dd>
+      </div>
+    ))}
+  </dl>
+</section>
+
+<style>
+  .cv-skills {
+    display: flex;
+    flex-direction: column;
+    margin-top: var(--space-section);
+  }
+
+  .cv-skills h2 {
+    width: var(--col-date);
+    text-align: right;
+    line-height: var(--lh-tight);
+    color: var(--ink-muted);
+    margin: 0 0 var(--space-heading);
+  }
+
+  .cv-skills dl {
+    margin: 0;
+  }
+
+  .row {
+    display: flex;
+    align-items: baseline;
+    justify-content: flex-start;
+    padding-top: var(--space-compact);
+  }
+
+  .group {
+    margin: 0;
+    flex: 0 0 var(--col-date);
+    text-align: right;
+    font-family: var(--font-mono);
+    font-size: var(--fs-label);
+    line-height: var(--lh-normal);
+    color: var(--ink-light);
+  }
+
+  .items {
+    margin: 0 0 0 var(--col-gap);
+    flex: 1 1 auto;
+    max-width: var(--measure);
+    font-family: var(--font-mono);
+    font-size: var(--fs-label);
+    line-height: var(--lh-normal);
+    color: var(--ink-muted);
+    text-wrap: balance;
+  }
+
+  .items span.item:not(:last-child)::after {
+    content: '\00a0· ';
+    color: var(--sep);
+  }
+
+  @media (max-width: 600px) {
+    .cv-skills h2 {
+      width: auto;
+      text-align: left;
+    }
+
+    .row {
+      flex-direction: column;
+      padding-top: var(--space-heading);
+    }
+
+    .group {
+      flex: 0 0 auto;
+      text-align: left;
+    }
+
+    .items {
+      margin-left: 0;
+      max-width: 100%;
+    }
+  }
+</style>

@@ -1,0 +1,376 @@
+{
+  "summary": [
+    "Senior front-end engineer with 8 years in JavaScript, TypeScript, Vue.js, React and Next.js, on top of a decade building real-time graphics and interactive installations in C++ and OpenGL.",
+    "Athens, GR - remote"
+  ],
+  "sections": [
+    {
+      "label": "Education",
+      "entries": [
+        {
+          "date": "May 2011",
+          "title": "MPS, Interactive Telecommunications",
+          "organization": "Tisch, NYU, USA",
+          "extra": "",
+          "tags": [],
+          "id": "2",
+          "type": "education"
+        },
+        {
+          "date": "Jun 2001",
+          "title": "MSc. by Research, Physics",
+          "organization": "SPS, University of Kent, UK",
+          "extra": "",
+          "tags": [],
+          "id": "1",
+          "type": "education"
+        },
+        {
+          "date": "Jun 1999",
+          "title": "BSc., Physics with Optoelectronics",
+          "organization": "SPS, University of Kent, UK",
+          "extra": "",
+          "tags": [],
+          "id": "0",
+          "type": "education"
+        }
+      ]
+    },
+    {
+      "label": "Experience",
+      "entries": [
+        {
+          "date": "May 2023 - present",
+          "title": "Senior Front-End Engineer",
+          "organization": "Allwyn Lottery Solutions, Remote",
+          "extra": "Front-end for the back-office systems behind Allwyn's lottery operations, across three applications. Both Next.js Pages and App Router, server components, cache components and prefetching.",
+          "tags": [
+            "TypeScript",
+            "Next.js",
+            "Vitest",
+            "Storybook"
+          ],
+          "id": 18,
+          "type": "work"
+        },
+        {
+          "date": "Jul 2021 - Apr 2023",
+          "title": "Senior Front-End Developer",
+          "organization": "Rokoko, Remote",
+          "extra": "Front-end on Rokoko Video, the browser tool that turns footage into motion-capture data, trimming client-side in Wasm. Also built Rokoko Care, a physiotherapy webapp.",
+          "tags": [
+            "TypeScript",
+            "React",
+            "Next.js",
+            "Canvas API",
+            "Three.js"
+          ],
+          "id": 17,
+          "type": "work"
+        },
+        {
+          "date": "May 2020 - Jun 2021",
+          "title": "Senior Front-End Engineer",
+          "organization": "LearnWorlds, Remote",
+          "extra": "Authoring Tools team on the LearnWorlds site builder. Built the JSON-schema-driven form builder, plus animated progress widgets.",
+          "tags": [
+            "Vue.js",
+            "Vuex",
+            "SVG Animations",
+            "Webpack"
+          ],
+          "id": 16,
+          "type": "work"
+        },
+        {
+          "date": "Nov 2019 - Apr 2020",
+          "title": "Senior Front-End Engineer",
+          "organization": "Goodfellas, Athens, GR",
+          "extra": "Freelance front-end across 5 client projects. Built the CallistaCrafts.com interface from scratch. No framework, no UI components kit.",
+          "tags": [
+            "Vanilla JS",
+            "Three.js",
+            "CSS Animations",
+            "Webpack"
+          ],
+          "id": 15,
+          "type": "work"
+        },
+        {
+          "date": "Jul 2018 - Oct 2019",
+          "title": "Senior Front-End Engineer",
+          "organization": "11888 giaola, Athens, GR",
+          "extra": "Led the Grunt to Webpack migration, introduced Storybook and built the Giaola UI Components kit from scratch on atomic design principles. Sole front-end on 5 new verticals.",
+          "tags": [
+            "Vue.js",
+            "Vuex",
+            "Storybook",
+            "XState",
+            "Webpack"
+          ],
+          "id": 14,
+          "type": "work"
+        },
+        {
+          "date": "Apr 2017 - Mar 2018",
+          "title": "Founder & Technical Director",
+          "organization": "BlockLicense, Athens, GR",
+          "extra": "Founded a startup in Eurobank's EGG incubator: licensing terms embedded in the media asset via Adobe XMP. Built the MVP solo in 2 months, using Solidity contracts and a Vue.js based Chrome extension.",
+          "tags": [
+            "Solidity",
+            "Vue.js",
+            "Vuex",
+            "SCSS",
+            "Webpack"
+          ],
+          "id": 13,
+          "type": "work"
+        }
+      ]
+    },
+    {
+      "label": "Earlier Experience",
+      "entries": [
+        {
+          "date": "Jun 2016 - Mar 2017",
+          "title": "Creative Coder",
+          "organization": "The Office for Experimental Media, Athens, GR",
+          "extra": "Self employed, building custom electronics and software with interactive media artists: environment sensing driving audio visual equipment such as video projections with real-time graphics.",
+          "tags": [
+            "C++",
+            "OpenGL",
+            "Cinder",
+            "OpenCV",
+            "Kinect",
+            "Arduino"
+          ],
+          "id": 12,
+          "type": "work"
+        },
+        {
+          "date": "May 2015 - May 2016",
+          "title": "IT Support",
+          "organization": "JNL+ Advertising, Athens, GR",
+          "extra": "A jack of all trades: admin of the Windows Server company-wide network and an on-premises render farm, plus mini websites for customers and internal interactive prototypes.",
+          "tags": [
+            "PHP",
+            "Kinect"
+          ],
+          "id": 11,
+          "type": "work"
+        },
+        {
+          "date": "Aug 2014 - Sep 2014",
+          "title": "Artist in Residence",
+          "organization": "SUBNET, Salzburg, AT",
+          "extra": "Two month residency, designing a CNC machine that prints Buddhist sand mandalas.",
+          "tags": [
+            "Solidworks",
+            "Arduino"
+          ],
+          "id": 10,
+          "type": "work"
+        },
+        {
+          "date": "Oct 2012 - Jan 2013",
+          "title": "Adjunct Lecturer, Physical Computing",
+          "organization": "FH Salzburg, Salzburg, AT",
+          "extra": "Introductory physical computing for postgraduate students, structured around hands-on workshops. The class scored top points in the curriculum in the student evaluation.",
+          "tags": [
+            "C++",
+            "Arduino"
+          ],
+          "id": "work-08"
+        },
+        {
+          "date": "Dec 2011 - Aug 2013",
+          "title": "Researcher, Multimedia Technology",
+          "organization": "FH Salzburg, Salzburg, AT",
+          "extra": "CADET, an Austrian government funded project: a new dataflow programming environment for creative applications, in C++ and OpenGL.",
+          "tags": [
+            "C++",
+            "QT",
+            "QT Quick",
+            "OpenCV",
+            "Cinder",
+            "BOOST"
+          ],
+          "id": 9,
+          "type": "work"
+        },
+        {
+          "date": "Jul 2011 - Nov 2011",
+          "title": "Creative Coding Freelancer",
+          "organization": "Pentagram, NYC, USA",
+          "extra": "Lead software developer in Eddie Opara's team. Built the real-time interactive graphics for the large-scale touch table installed at the SCAD Museum of Art in Savannah.",
+          "tags": [
+            "C++",
+            "OpenGL",
+            "Cinder"
+          ],
+          "id": 7,
+          "type": "work"
+        },
+        {
+          "date": "Jun 2010 - Aug 2010",
+          "title": "Creative Coding Intern",
+          "organization": "Potion Design, NYC, USA",
+          "extra": "Procedural real-time graphics for the award-winning interactive tables and wall at the NOVIY Bar Restaurant in Moscow.",
+          "tags": [
+            "C++",
+            "OpenGL",
+            "OpenCV",
+            "PoCode"
+          ],
+          "id": 6,
+          "type": "work"
+        },
+        {
+          "date": "Jan 2008 - Jul 2009",
+          "title": "Creative Technologist Freelancer",
+          "organization": "Self Employed, Athens, GR",
+          "extra": "Projects including the “Marlboro Sensor Glove” for Arc Worldwide, an interactive installation that toured several Greek cities promoting Marlboro.",
+          "tags": [
+            "Processing",
+            "OpenCV",
+            "Solidworks"
+          ],
+          "id": 5,
+          "type": "work"
+        }
+      ]
+    },
+    {
+      "label": "Selected Recognition",
+      "entries": [
+        {
+          "date": "2013",
+          "title": "Tech Reviewer, K. Rijnieks, “Cinder - Begin Creative Coding”, Packt",
+          "organization": null,
+          "extra": null,
+          "tags": null,
+          "id": 5,
+          "type": "recognition"
+        },
+        {
+          "date": "2013",
+          "title": "Honorary Mention, Salzburger Landespreis für Medienkunst",
+          "organization": null,
+          "extra": null,
+          "tags": null,
+          "id": 4,
+          "type": "recognition"
+        },
+        {
+          "date": "2012",
+          "title": "Communication Arts Annual, Interactive - with Potion",
+          "organization": null,
+          "extra": null,
+          "tags": null,
+          "id": 3,
+          "type": "recognition"
+        },
+        {
+          "date": "2011",
+          "title": "Annual Design Review, Interactives, I.D. Magazine - with Potion",
+          "organization": null,
+          "extra": null,
+          "tags": null,
+          "id": 2,
+          "type": "recognition"
+        },
+        {
+          "date": "2010",
+          "title": "George E. Athans Scholar, NYU",
+          "organization": null,
+          "extra": null,
+          "tags": null,
+          "id": 1,
+          "type": "recognition"
+        },
+        {
+          "date": "2009 - 2011",
+          "title": "Works displayed at the ITP Winter Show, Come Out & Play Festival, 3rd Ward and the Vimeo World popup gallery, NYC",
+          "organization": null,
+          "extra": null,
+          "tags": null,
+          "id": 0,
+          "type": "recognition"
+        }
+      ]
+    }
+  ],
+  "skills": {
+    "label": "Skills",
+    "groups": [
+      {
+        "label": "Languages",
+        "items": [
+          "HTML",
+          "CSS",
+          "TypeScript"
+        ]
+      },
+      {
+        "label": "Frameworks",
+        "items": [
+          "React",
+          "Next.js",
+          "Vue.js",
+          "Nuxt"
+        ]
+      },
+      {
+        "label": "State & Data",
+        "items": [
+          "Jotai",
+          "Zustand",
+          "Redux",
+          "Vuex",
+          "XState",
+          "TanStack Query"
+        ]
+      },
+      {
+        "label": "Testing & Docs",
+        "items": [
+          "Vitest",
+          "Storybook"
+        ]
+      },
+      {
+        "label": "Tooling",
+        "items": [
+          "Webpack",
+          "Vite"
+        ]
+      },
+      {
+        "label": "Web Graphics",
+        "items": [
+          "Canvas API",
+          "WebGL",
+          "Three.js",
+          "p5.js"
+        ]
+      },
+      {
+        "label": "Animation",
+        "items": [
+          "CSS Animations",
+          "SVG Animations",
+          "WAAPI"
+        ]
+      },
+      {
+        "label": "Native Graphics",
+        "items": [
+          "C++",
+          "OpenGL",
+          "openFrameworks",
+          "Cinder"
+        ]
+      }
+    ]
+  }
+}

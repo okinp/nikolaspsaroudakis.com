@@ -1,0 +1,175 @@
+---
+// Mirrors ~/Work/NikolasPsaroudakisCV/src/components/CvSection.tsx.
+import type { CvEntry, CvSectionData } from '../types/cv';
+
+interface Props {
+  sectionData?: CvSectionData;
+  variant?: 'full' | 'condensed';
+}
+
+const { sectionData = { label: '', entries: [] }, variant = 'full' } = Astro.props;
+const condensed = variant === 'condensed';
+
+// Awards, technical reviewing and festivals carry a title and nothing else,
+// so without this they'd render in the role-title style.
+function isCompact({ organization, extra, tags }: CvEntry): boolean {
+  return !organization && !extra && !(tags && tags.length);
+}
+---
+<section class="cv-section">
+  <h2 class="rail-label">{sectionData.label}</h2>
+  <ul>
+    {sectionData.entries.map((entry) => {
+      const showFull = !condensed || entry.featured === true;
+      const oneLine = !showFull || isCompact(entry);
+      const org = entry.organization?.trim();
+      const Title = oneLine ? 'div' : 'h3';
+      return (
+        <li class:list={[oneLine && 'entry--compact']}>
+          <p class="date">{entry.date}</p>
+          <div class="detail">
+            {entry.title && (
+              <Title class="detail__title">
+                {entry.title}
+                {!showFull && org && <span class="condensedOrg">{' - '}{org}</span>}
+              </Title>
+            )}
+            {showFull && org && <div>{org}</div>}
+            {showFull && entry.extra && <span>{entry.extra}</span>}
+            {showFull && entry.tags && entry.tags.length > 0 && (
+              <div class="tag-run">
+                {entry.tags.map((tag) => <span class="tag">{tag}</span>)}
+              </div>
+            )}
+          </div>
+        </li>
+      );
+    })}
+  </ul>
+</section>
+
+<style>
+  section.cv-section {
+    display: flex;
+    flex-direction: column;
+    margin-top: var(--space-section);
+  }
+
+  section.cv-section h2 {
+    width: var(--col-date);
+    text-align: right;
+    line-height: var(--lh-tight);
+    color: var(--ink-muted);
+    margin: 0 0 var(--space-heading);
+  }
+
+  section.cv-section ul {
+    list-style-type: none;
+    padding: 0;
+    margin: 0;
+  }
+
+  section.cv-section ul li {
+    display: flex;
+    align-items: baseline;
+    justify-content: flex-start;
+    font-size: var(--fs-body);
+    margin: var(--space-entry) 0 0;
+  }
+
+  section.cv-section ul li:first-child {
+    margin-top: 0;
+  }
+
+  section.cv-section ul li.entry--compact {
+    margin-top: 0;
+    padding-top: var(--space-compact);
+  }
+
+  section.cv-section ul li.entry--compact:first-child {
+    padding-top: 0;
+  }
+
+  section.cv-section ul li.entry--compact .detail > .detail__title {
+    font-size: var(--fs-body);
+    font-weight: var(--fw-normal);
+    line-height: var(--lh-normal);
+    color: var(--ink);
+  }
+
+  section.cv-section ul li.entry--compact .condensedOrg {
+    color: var(--ink-muted);
+  }
+
+  section.cv-section ul li:not(.entry--compact) + li.entry--compact {
+    padding-top: var(--space-entry);
+  }
+
+  section.cv-section p.date {
+    margin: 0;
+    text-align: right;
+    flex: 0 0 var(--col-date);
+    font-family: var(--font-mono);
+    font-size: var(--fs-label);
+    line-height: var(--lh-normal);
+    color: var(--ink-light);
+    font-variant-numeric: tabular-nums;
+  }
+
+  section.cv-section .detail {
+    margin-left: var(--col-gap);
+    flex: 1 1 auto;
+    max-width: var(--measure);
+    display: flex;
+    flex-direction: column;
+  }
+
+  section.cv-section .detail > .detail__title {
+    margin: 0;
+    font-size: var(--fs-title);
+    font-weight: var(--fw-semibold);
+    line-height: var(--lh-snug);
+    color: var(--ink);
+  }
+
+  section.cv-section .detail > div:not(.detail__title):not(.tag-run) {
+    font-size: var(--fs-body);
+    line-height: var(--lh-snug);
+    color: var(--ink-muted);
+  }
+
+  section.cv-section .detail > span {
+    margin-top: 6px;
+    font-size: var(--fs-body);
+    line-height: var(--lh-normal);
+    color: var(--ink-muted);
+  }
+
+  section.cv-section .tag-run {
+    margin-top: 10px;
+    text-wrap: balance;
+  }
+
+  @media (max-width: 600px) {
+    section.cv-section h2 {
+      width: auto;
+      text-align: left;
+    }
+
+    section.cv-section ul li {
+      flex-direction: column;
+      align-items: flex-start;
+    }
+
+    section.cv-section p.date {
+      flex: 0 0 auto;
+      text-align: left;
+      margin-bottom: 2px;
+    }
+
+    section.cv-section .detail {
+      margin-left: 0;
+      max-width: 100%;
+    }
+  }
+</style>

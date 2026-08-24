@@ -1,0 +1,125 @@
+---
+// Mirrors ~/Work/NikolasPsaroudakisCV/src/components/Page.tsx, rendering the
+// same cv.json against this site's Layout instead of a standalone document.
+import Layout from '../layouts/Layout.astro';
+import CvSection from '../components/CvSection.astro';
+import CvSkills from '../components/CvSkills.astro';
+import cvDataJson from '../data/cv.json';
+import type { CvData } from '../types/cv';
+
+const cvdata = cvDataJson as CvData;
+const section = (label: string) => cvdata.sections.find((s) => s.label === label);
+---
+<Layout title="CV" description="The CV of Nikolas Psaroudakis: senior front-end engineer and creative technologist.">
+  <div class="cv-page">
+    <header class="masthead">
+      <div>
+        <h1 class="name">Nikolas<br />Psaroudakis</h1>
+      </div>
+      <div class="header-aside">
+        <ul class="contact">
+          <li><a class="link" href="tel:+306945297001">+30-6945297001</a></li>
+          <li><a class="link" href="mailto:psaroudakis@gmail.com">psaroudakis@gmail.com</a></li>
+          <li>
+            <a class="link" href="https://www.linkedin.com/in/nikolaspsaroudakis">linkedin.com/in/nikolaspsaroudakis</a>
+          </li>
+        </ul>
+        <a class="download" href="/assets/NikolasPsaroudakisCV.pdf">
+          <span aria-hidden="true">&darr; </span>Download PDF
+        </a>
+      </div>
+    </header>
+    {cvdata.summary?.map((line) => <p class="summary">{line}</p>)}
+
+    <CvSection sectionData={section('Experience')} />
+    <CvSkills dataProp={cvdata.skills} />
+    <CvSection sectionData={section('Earlier Experience')} variant="condensed" />
+    <CvSection sectionData={section('Education')} variant="condensed" />
+    <CvSection sectionData={section('Selected Recognition')} />
+  </div>
+</Layout>
+
+<style>
+  .cv-page {
+    max-width: calc(var(--col-date) + var(--col-gap) + var(--measure));
+    margin: 0 auto;
+    color: var(--ink-muted);
+  }
+
+  .masthead {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: var(--col-gap);
+    padding-bottom: 1.5em;
+    border-bottom: 1px solid var(--ink);
+    margin-bottom: var(--space-section);
+  }
+
+  .name {
+    text-transform: uppercase;
+    font-weight: var(--fw-bold);
+    font-size: var(--fs-name);
+    line-height: var(--lh-tight);
+    letter-spacing: var(--tracking-name);
+    color: var(--ink);
+    margin: 0;
+  }
+
+  .header-aside {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+    gap: 18px;
+  }
+
+  .contact {
+    margin: 0;
+    padding: 0;
+    list-style-type: none;
+    font-size: var(--fs-meta);
+    line-height: 1.35;
+    font-variant-numeric: tabular-nums;
+    text-align: right;
+  }
+
+  .download {
+    font-family: var(--font-mono);
+    font-size: var(--fs-tag);
+    letter-spacing: var(--tracking-rail);
+    text-transform: uppercase;
+    color: var(--ink-light);
+    text-decoration: none;
+  }
+
+  .download:hover {
+    color: var(--ink);
+    text-decoration: underline;
+    text-underline-offset: 3px;
+  }
+
+  .summary {
+    margin: 12px 0 0;
+    color: var(--ink);
+  }
+
+  .summary + .summary {
+    margin-top: 6px;
+  }
+
+  @media (max-width: 600px) {
+    .masthead {
+      flex-direction: column;
+      align-items: flex-start;
+      gap: 16px;
+    }
+
+    .contact {
+      text-align: left;
+    }
+
+    .header-aside {
+      align-items: flex-start;
+    }
+  }
+</style>
