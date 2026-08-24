@@ -1,6 +1,45 @@
 ---
 import Layout from '../layouts/Layout.astro';
+import ProjectCard from '../components/ProjectCard.astro';
+import { getCollection } from 'astro:content';
+
+const projects = (await getCollection('projects'))
+  .sort((a, b) => b.data.date.valueOf() - a.data.date.valueOf())
+  .slice(0, 3);
+
+const [latestPost] = (await getCollection('blog')).sort((a, b) => b.data.date.valueOf() - a.data.date.valueOf());
 ---
 <Layout>
-  <h1 class="text-3xl font-semibold">Layout scaffold OK</h1>
+  <section class="mb-16 border-b border-neutral-300 pb-12">
+    <p class="font-mono text-xs uppercase tracking-widest text-orange-600">Athens, Greece</p>
+    <h1 class="mt-2 max-w-2xl text-3xl font-semibold tracking-tight sm:text-4xl">
+      Maker, developer, and artist working across code, electronics, and physical fabrication.
+    </h1>
+    <p class="mt-4 max-w-xl text-neutral-600">
+      <a href="/about/" class="underline hover:text-orange-600">More about Nikolas &rarr;</a>
+    </p>
+  </section>
+
+  <section class="mb-16">
+    <div class="mb-6 flex items-baseline justify-between">
+      <h2 class="font-mono text-xs uppercase tracking-widest text-neutral-500">Selected Projects</h2>
+      <a href="/projects/" class="font-mono text-xs uppercase tracking-wide text-neutral-500 hover:text-orange-600">
+        All projects &rarr;
+      </a>
+    </div>
+    <div class="grid gap-8 sm:grid-cols-3">
+      {projects.map((project) => <ProjectCard project={project} />)}
+    </div>
+  </section>
+
+  {latestPost && (
+    <section>
+      <h2 class="mb-6 font-mono text-xs uppercase tracking-widest text-neutral-500">Latest from the Blog</h2>
+      <p>
+        <a href={`/blog/${latestPost.id}/`} class="text-lg font-semibold hover:text-orange-600">
+          {latestPost.data.title}
+        </a>
+      </p>
+    </section>
+  )}
 </Layout>
