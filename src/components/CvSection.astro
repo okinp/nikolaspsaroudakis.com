@@ -172,4 +172,24 @@ function isCompact({ organization, extra, tags }: CvEntry): boolean {
       max-width: 100%;
     }
   }
+
+  /* Keep the rail readable to a machine. PDF has no columns, no rows and
+     no DOM - only positioned glyphs, and a text extractor rebuilds
+     reading order by finding vertical bands of whitespace and treating
+     them as column boundaries. The gutter between --col-date and the
+     text axis is exactly that: an unbroken white stripe down every row,
+     so extractors split there and read all the dates before any title.
+     The fix is to interrupt the stripe on every row: each date gets a
+     zero-width run of transparent glyphs parked in the gutter, on its
+     own baseline, so the row reads as one line to an extractor while
+     staying pixel-identical on screen and paper. */
+  @media print {
+    section.cv-section ul li p.date::after {
+      content: '\00a0·\00a0\00a0\00a0';
+      display: inline-block;
+      width: 0;
+      white-space: pre;
+      color: transparent;
+    }
+  }
 </style>

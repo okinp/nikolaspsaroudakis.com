@@ -24,9 +24,9 @@ const section = (label: string) => cvdata.sections.find((s) => s.label === label
             <a class="link" href="https://www.linkedin.com/in/nikolaspsaroudakis">linkedin.com/in/nikolaspsaroudakis</a>
           </li>
         </ul>
-        <a class="download" href="/assets/NikolasPsaroudakisCV.pdf">
+        <button type="button" class="download" onclick="window.print()">
           <span aria-hidden="true">&darr; </span>Download PDF
-        </a>
+        </button>
       </div>
     </header>
     {cvdata.summary?.map((line) => <p class="summary">{line}</p>)}
@@ -84,18 +84,35 @@ const section = (label: string) => cvdata.sections.find((s) => s.label === label
   }
 
   .download {
+    appearance: none;
+    background: none;
+    border: none;
+    padding: 0;
     font-family: var(--font-mono);
     font-size: var(--fs-tag);
     letter-spacing: var(--tracking-rail);
     text-transform: uppercase;
     color: var(--ink-light);
-    text-decoration: none;
+    cursor: pointer;
+    transition: color 120ms ease;
   }
 
   .download:hover {
     color: var(--ink);
     text-decoration: underline;
     text-underline-offset: 3px;
+  }
+
+  .download:focus-visible {
+    outline: 2px solid var(--ink);
+    outline-offset: 2px;
+    border-radius: 1px;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    .download {
+      transition: none;
+    }
   }
 
   .summary {
@@ -120,6 +137,36 @@ const section = (label: string) => cvdata.sections.find((s) => s.label === label
 
     .header-aside {
       align-items: flex-start;
+    }
+  }
+
+  /* Screen and print diverge by design: on screen the CV sits inside the
+     site's nav/footer chrome (hidden globally for print, see global.css);
+     in print it fills the sheet's type area on its own, page margins
+     coming from the @page rule in global.css. */
+  @media print {
+    .cv-page {
+      padding: 0;
+      break-after: avoid;
+    }
+
+    .download {
+      display: none;
+    }
+
+    .link {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    /* Every contact link's visible text already is its destination
+       (the phone number, the email, the LinkedIn path), so appending the
+       href would print each one twice. This only fires for a future link
+       that isn't already .link, so it can't print as a dead word. */
+    a[href^='http']:not(.link)::after {
+      content: ' (' attr(href) ')';
+      font-size: var(--fs-tag);
+      font-family: var(--font-mono);
     }
   }
 </style>
