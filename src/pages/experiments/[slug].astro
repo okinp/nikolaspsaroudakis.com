@@ -1,0 +1,23 @@
+---
+import { getCollection, render } from 'astro:content';
+import ExperimentLayout from '../../layouts/ExperimentLayout.astro';
+
+export async function getStaticPaths() {
+  const experiments = await getCollection('experiments');
+  return experiments.map((experiment) => ({
+    params: { slug: experiment.id },
+    props: { experiment },
+  }));
+}
+
+const { experiment } = Astro.props;
+const { Content } = await render(experiment);
+---
+<ExperimentLayout
+  title={experiment.data.title}
+  date={experiment.data.date}
+  madeWith={experiment.data.madeWith}
+  technology={experiment.data.technology}
+>
+  <Content />
+</ExperimentLayout>

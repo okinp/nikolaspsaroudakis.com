@@ -1,0 +1,15 @@
+---
+import Layout from '../../layouts/Layout.astro';
+import ExperimentCard from '../../components/ExperimentCard.astro';
+import { getCollection } from 'astro:content';
+
+const experiments = (await getCollection('experiments')).sort(
+  (a, b) => b.data.date.valueOf() - a.data.date.valueOf()
+);
+---
+<Layout title="Experiments">
+  <h1 class="mb-8 font-mono text-xs uppercase tracking-widest text-neutral-500">Experiments</h1>
+  <div class="grid gap-8 sm:grid-cols-2 lg:grid-cols-3">
+    {experiments.map((experiment) => <ExperimentCard experiment={experiment} />)}
+  </div>
+</Layout>
