@@ -1,0 +1,28 @@
+---
+const nav = [
+  { href: '/projects/', label: 'projects' },
+  { href: '/blog/', label: 'blog' },
+  { href: '/about/', label: 'about' },
+];
+const currentPath = Astro.url.pathname;
+---
+<header class="border-b border-neutral-300">
+  <div class="mx-auto flex max-w-4xl flex-wrap items-baseline justify-between gap-4 px-4 py-6">
+    <a href="/" class="text-lg font-semibold tracking-tight">Nikolas Psaroudakis</a>
+    <nav>
+      <ul class="flex gap-6 font-mono text-sm uppercase tracking-wide">
+        {nav.map((item) => (
+          <li>
+            <a
+              href={item.href}
+              class={`hover:text-orange-600 ${currentPath.startsWith(item.href) ? 'text-orange-600' : 'text-neutral-700'}`}
+              aria-current={currentPath.startsWith(item.href) ? 'page' : undefined}
+            >
+              {item.label}
+            </a>
+          </li>
+        ))}
+      </ul>
+    </nav>
+  </div>
+</header>
