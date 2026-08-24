@@ -1,0 +1,29 @@
+---
+import { getCollection } from 'astro:content';
+import Layout from '../../../layouts/Layout.astro';
+import PostListItem from '../../../components/PostListItem.astro';
+
+export async function getStaticPaths() {
+  const posts = await getCollection('blog');
+  const tags = [...new Set(posts.flatMap((post) => post.data.tags))];
+  return tags.map((tag) => {
+    const filtered = posts
+      .filter((post) => post.data.tags.includes(tag))
+      .sort((a, b) => b.data.date.valueOf() - a.data.date.valueOf());
+    return {
+      params: { tag },
+      props: { tag, posts: filtered },
+    };
+  });
+}
+
+const { tag, posts } = Astro.props;
+---
+<Layout title={`Tag: ${tag}`}>
+  <h1 class="mb-8 font-mono text-xs uppercase tracking-widest text-neutral-500">
+    Posts tagged &ldquo;{tag}&rdquo;
+  </h1>
+  <ul class="space-y-8">
+    {posts.map((post) => <PostListItem post={post} />)}
+  </ul>
+</Layout>
