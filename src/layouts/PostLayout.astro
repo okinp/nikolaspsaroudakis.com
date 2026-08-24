@@ -1,0 +1,35 @@
+---
+import Layout from './Layout.astro';
+
+interface Props {
+  title: string;
+  date: Date;
+  tags: string[];
+}
+
+const { title, date, tags } = Astro.props;
+const formattedDate = date.toLocaleDateString('en-US', { year: 'numeric', month: 'short', day: 'numeric' });
+---
+<Layout title={title}>
+  <article>
+    <header class="mb-8 border-b border-neutral-300 pb-6">
+      <h1 class="text-2xl font-semibold tracking-tight">{title}</h1>
+      <p class="mt-2 font-mono text-xs uppercase tracking-wide text-neutral-500">
+        {formattedDate}
+        {tags.length > 0 && (
+          <>
+            {' · '}
+            {tags.map((tag, i) => (
+              <>
+                <a href={`/blog/tags/${tag}/`} class="hover:text-orange-600">{tag}</a>{i < tags.length - 1 ? ', ' : ''}
+              </>
+            ))}
+          </>
+        )}
+      </p>
+    </header>
+    <div class="content">
+      <slot />
+    </div>
+  </article>
+</Layout>
