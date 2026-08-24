@@ -6,7 +6,7 @@ import { getCollection } from 'astro:content';
 const projects = (await getCollection('projects')).sort((a, b) => b.data.date.valueOf() - a.data.date.valueOf());
 ---
 <Layout title="Projects">
-  <h1 class="mb-8 font-mono text-xs uppercase tracking-widest text-neutral-500">Projects</h1>
+  <h1 class="rail-label mb-8">Projects</h1>
   <div class="grid gap-8 sm:grid-cols-2 lg:grid-cols-3">
     {projects.map((project) => <ProjectCard project={project} />)}
   </div>

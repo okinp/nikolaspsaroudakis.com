@@ -6,16 +6,23 @@ const nav = [
 ];
 const currentPath = Astro.url.pathname;
 ---
-<header class="border-b border-neutral-300">
+<header class="border-b" style="border-color: var(--rule);">
   <div class="mx-auto flex max-w-4xl flex-wrap items-baseline justify-between gap-4 px-4 py-6">
-    <a href="/" class="text-lg font-semibold tracking-tight">Nikolas Psaroudakis</a>
+    <a
+      href="/"
+      class="text-[17px] font-bold uppercase"
+      style="color: var(--ink); letter-spacing: var(--tracking-name);"
+    >
+      Nikolas Psaroudakis
+    </a>
     <nav>
-      <ul class="flex gap-6 font-mono text-sm uppercase tracking-wide">
+      <ul class="rail-label flex gap-6" style="font-weight: var(--fw-medium);">
         {nav.map((item) => (
           <li>
             <a
               href={item.href}
-              class={`hover:text-orange-600 ${currentPath.startsWith(item.href) ? 'text-orange-600' : 'text-neutral-700'}`}
+              class="link"
+              style={currentPath.startsWith(item.href) ? 'color: var(--ink);' : undefined}
               aria-current={currentPath.startsWith(item.href) ? 'page' : undefined}
             >
               {item.label}

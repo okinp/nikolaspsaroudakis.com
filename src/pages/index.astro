@@ -12,20 +12,20 @@ const [latestExperiment] = (await getCollection('experiments')).sort(
 );
 ---
 <Layout>
-  <section class="mb-16 border-b border-neutral-300 pb-12">
-    <p class="font-mono text-xs uppercase tracking-widest text-orange-600">Athens, Greece</p>
-    <h1 class="mt-2 max-w-2xl text-3xl font-semibold tracking-tight sm:text-4xl">
+  <section class="mb-16 border-b pb-12" style="border-color: var(--rule);">
+    <p class="rail-label">Athens, Greece</p>
+    <h1 class="mt-2 max-w-2xl text-3xl sm:text-4xl" style="color: var(--ink); font-weight: var(--fw-bold); line-height: var(--lh-tight);">
       Maker, developer, and artist working across code, electronics, and physical fabrication.
     </h1>
-    <p class="mt-4 max-w-xl text-neutral-600">
-      <a href="/about/" class="underline hover:text-orange-600">More about Nikolas &rarr;</a>
+    <p class="mt-4 max-w-xl" style="color: var(--ink-muted);">
+      <a href="/about/" class="link">More about Nikolas &rarr;</a>
     </p>
   </section>
 
   <section class="mb-16">
     <div class="mb-6 flex items-baseline justify-between">
-      <h2 class="font-mono text-xs uppercase tracking-widest text-neutral-500">Selected Projects</h2>
-      <a href="/projects/" class="font-mono text-xs uppercase tracking-wide text-neutral-500 hover:text-orange-600">
+      <h2 class="rail-label">Selected Projects</h2>
+      <a href="/projects/" class="rail-label link" style="font-weight: var(--fw-medium);">
         All projects &rarr;
       </a>
     </div>
@@ -36,9 +36,13 @@ const [latestExperiment] = (await getCollection('experiments')).sort(
 
   {latestExperiment && (
     <section>
-      <h2 class="mb-6 font-mono text-xs uppercase tracking-widest text-neutral-500">Latest Experiment</h2>
+      <h2 class="rail-label mb-6">Latest Experiment</h2>
       <p>
-        <a href={`/experiments/${latestExperiment.id}/`} class="text-lg font-semibold hover:text-orange-600">
+        <a
+          href={`/experiments/${latestExperiment.id}/`}
+          class="link text-lg"
+          style="color: var(--ink); font-weight: var(--fw-semibold);"
+        >
           {latestExperiment.data.title}
         </a>
       </p>

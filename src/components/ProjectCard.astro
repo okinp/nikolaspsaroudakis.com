@@ -8,8 +8,8 @@ interface Props {
 const { project } = Astro.props;
 const year = project.data.date.getFullYear();
 ---
-<a href={`/projects/${project.id}/`} class="group block border border-neutral-300">
-  <div class="aspect-[4/3] overflow-hidden bg-neutral-100">
+<a href={`/projects/${project.id}/`} class="group block border" style="border-color: var(--rule);">
+  <div class="aspect-[4/3] overflow-hidden" style="background: var(--rule);">
     <img
       src={project.data.frontImageUrl}
       alt={project.data.title}
@@ -18,7 +18,7 @@ const year = project.data.date.getFullYear();
     />
   </div>
   <div class="flex items-baseline justify-between p-3">
-    <span class="font-medium group-hover:text-orange-600">{project.data.title}</span>
-    <span class="font-mono text-xs text-neutral-500">{year}</span>
+    <span class="card-title transition-colors">{project.data.title}</span>
+    <span class="meta">{year}</span>
   </div>
 </a>
