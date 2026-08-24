@@ -12,24 +12,24 @@ const section = (label: string) => cvdata.sections.find((s) => s.label === label
 ---
 <Layout title="CV" description="The CV of Nikolas Psaroudakis: senior front-end engineer and creative technologist.">
   <div class="cv-page">
-    <header class="masthead">
-      <div>
+    <header>
+      <div class="masthead">
         <h1 class="name">Nikolas<br />Psaroudakis</h1>
+        <div class="header-aside">
+          <ul class="contact">
+            <li><a class="link" href="tel:+306945297001">+30-6945297001</a></li>
+            <li><a class="link" href="mailto:psaroudakis@gmail.com">psaroudakis@gmail.com</a></li>
+            <li>
+              <a class="link" href="https://www.linkedin.com/in/nikolaspsaroudakis">linkedin.com/in/nikolaspsaroudakis</a>
+            </li>
+          </ul>
+          <button type="button" class="download" onclick="window.print()">
+            <span aria-hidden="true">&darr; </span>Download PDF
+          </button>
+        </div>
       </div>
-      <div class="header-aside">
-        <ul class="contact">
-          <li><a class="link" href="tel:+306945297001">+30-6945297001</a></li>
-          <li><a class="link" href="mailto:psaroudakis@gmail.com">psaroudakis@gmail.com</a></li>
-          <li>
-            <a class="link" href="https://www.linkedin.com/in/nikolaspsaroudakis">linkedin.com/in/nikolaspsaroudakis</a>
-          </li>
-        </ul>
-        <button type="button" class="download" onclick="window.print()">
-          <span aria-hidden="true">&darr; </span>Download PDF
-        </button>
-      </div>
+      {cvdata.summary?.map((line) => <p class="summary">{line}</p>)}
     </header>
-    {cvdata.summary?.map((line) => <p class="summary">{line}</p>)}
 
     <CvSection sectionData={section('Experience')} />
     <CvSkills dataProp={cvdata.skills} />
@@ -46,14 +46,17 @@ const section = (label: string) => cvdata.sections.find((s) => s.label === label
     color: var(--ink-muted);
   }
 
+  header {
+    padding-bottom: 1.5em;
+    border-bottom: 1px solid var(--ink);
+    margin-bottom: var(--space-section);
+  }
+
   .masthead {
     display: flex;
     justify-content: space-between;
     align-items: flex-start;
     gap: var(--col-gap);
-    padding-bottom: 1.5em;
-    border-bottom: 1px solid var(--ink);
-    margin-bottom: var(--space-section);
   }
 
   .name {
