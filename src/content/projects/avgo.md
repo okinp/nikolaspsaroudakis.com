@@ -8,7 +8,7 @@ frontImageUrl: "https://farm3.staticflickr.com/2897/14317492280_442fcb43b6_o.png
 
 <div class="my-8 grid gap-4 sm:grid-cols-2">
   <a href="https://www.flickr.com/photos/okinp/14326857390/" target="_blank" rel="noopener noreferrer" class="block border border-neutral-300">
-    <img src="https://live.staticflickr.com/2940/14326857390_f1fddc3732_c.jpg" width="780" height="520" alt="IMG_1089" loading="lazy" class="h-auto w-full" />
+    <img src="https://live.staticflickr.com/2940/14326857390_f1fddc3732_c.jpg" width="780" height="520" alt="IMG_1089 by okinp" loading="lazy" class="h-auto w-full" />
   </a>
 </div>
 
@@ -20,12 +20,12 @@ Avgo was designed and fabricated with [Michael Doherty](http://neufuture.com/).
 
 <div class="my-8 grid gap-4 sm:grid-cols-2">
   <a href="https://www.flickr.com/photos/okinp/14512132874/" target="_blank" rel="noopener noreferrer" class="block border border-neutral-300">
-    <img src="https://live.staticflickr.com/2908/14512132874_c1ce44847c_c.jpg" width="780" height="520" alt="IMG_1093" loading="lazy" class="h-auto w-full" />
+    <img src="https://live.staticflickr.com/2908/14512132874_c1ce44847c_c.jpg" width="780" height="520" alt="IMG_1093 by okinp" loading="lazy" class="h-auto w-full" />
   </a>
   <a href="https://www.flickr.com/photos/okinp/14513521645/" target="_blank" rel="noopener noreferrer" class="block border border-neutral-300">
-    <img src="https://live.staticflickr.com/3855/14513521645_9f692fc747_c.jpg" width="780" height="520" alt="IMG_1122" loading="lazy" class="h-auto w-full" />
+    <img src="https://live.staticflickr.com/3855/14513521645_9f692fc747_c.jpg" width="780" height="520" alt="IMG_1122 by okinp" loading="lazy" class="h-auto w-full" />
   </a>
   <a href="https://www.flickr.com/photos/okinp/14513522545/" target="_blank" rel="noopener noreferrer" class="block border border-neutral-300">
-    <img src="https://live.staticflickr.com/3923/14513522545_0a419d1837_c.jpg" width="780" height="520" alt="IMG_1127" loading="lazy" class="h-auto w-full" />
+    <img src="https://live.staticflickr.com/3923/14513522545_0a419d1837_c.jpg" width="780" height="520" alt="IMG_1127 by okinp" loading="lazy" class="h-auto w-full" />
   </a>
 </div>

@@ -7,7 +7,7 @@ frontImageUrl: "https://farm6.staticflickr.com/5521/14504321601_1aa4f870e2_o.png
 ---
 
 <div class="my-8 aspect-video w-full border border-neutral-300">
-  <iframe src="https://player.vimeo.com/video/99254639" title="Latent Light Life" class="h-full w-full" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen loading="lazy"></iframe>
+  <iframe src="https://player.vimeo.com/video/99254639" title="Latent Light Life at ITP" class="h-full w-full" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen loading="lazy"></iframe>
 </div>
 
 *Latent Light Life* is an interactive video installation, where participants use their voice to scare light creatures out of hiding.

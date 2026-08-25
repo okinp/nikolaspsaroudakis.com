@@ -149,6 +149,18 @@ body {
   list-style: decimal;
 }
 
+.content blockquote {
+  margin: 0 0 1.25em;
+  padding-left: 1em;
+  border-left: 2px solid var(--rule);
+  color: var(--ink-muted);
+  font-style: italic;
+}
+
+.content blockquote p:last-child {
+  margin-bottom: 0;
+}
+
 /*
  * Print, ported from the CV project's global.scss. A uniform A4 frame,
  * and every token that scales with type steps down ~14% so a 14px screen

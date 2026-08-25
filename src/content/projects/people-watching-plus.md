@@ -6,7 +6,7 @@ frontImageUrl: "https://farm8.staticflickr.com/7519/16314167836_a0952e0799_o.jpg
 ---
 
 <div class="my-8 aspect-video w-full border border-neutral-300">
-  <iframe src="https://player.vimeo.com/video/11126782" title="People Watching +" class="h-full w-full" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen loading="lazy"></iframe>
+  <iframe src="https://player.vimeo.com/video/11126782" title="People Watching Plus" class="h-full w-full" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen loading="lazy"></iframe>
 </div>
 
 A common phrase in any metropolis is the term *people watching*. This game takes the restful past-time and adds an interactive element.
