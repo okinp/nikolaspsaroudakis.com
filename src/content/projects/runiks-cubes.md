@@ -3,7 +3,7 @@ title: "Runik's Cubes"
 date: 2009-12-24
 madeWith: "Rune Madsen"
 technology: "Arduino, Sensors, XBee, Processing"
-frontImageUrl: "https://farm3.staticflickr.com/2924/14321057770_ddd48f542a_o.png"
+frontImageUrl: "/images/projects/14321057770_ddd48f542a_o.jpg"
 ---
 
 <div class="my-8 aspect-video w-full border border-neutral-300">
@@ -26,9 +26,9 @@ Runik's Cubes is a project created with [Rune Madsen](http://runemadsen.com/).
 
 <div class="my-8 grid gap-4 sm:grid-cols-2">
   <a href="https://www.flickr.com/photos/okinp/14326897499/" target="_blank" rel="noopener noreferrer" class="block border border-neutral-300">
-    <img src="https://live.staticflickr.com/3879/14326897499_fd324cda7b_c.jpg" width="780" height="585" alt="P1040385" loading="lazy" class="h-auto w-full" />
+    <img src="/images/projects/14326897499_fd324cda7b_c.jpg" width="780" height="585" alt="P1040385" loading="lazy" class="h-auto w-full" />
   </a>
   <a href="https://www.flickr.com/photos/okinp/14513496335/" target="_blank" rel="noopener noreferrer" class="block border border-neutral-300">
-    <img src="https://live.staticflickr.com/3844/14513496335_0f50e058e4_c.jpg" width="780" height="439" alt="P1040405" loading="lazy" class="h-auto w-full" />
+    <img src="/images/projects/14513496335_0f50e058e4_c.jpg" width="780" height="439" alt="P1040405" loading="lazy" class="h-auto w-full" />
   </a>
 </div>

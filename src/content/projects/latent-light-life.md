@@ -3,7 +3,7 @@ title: "Latent Light Life"
 date: 2010-05-08
 madeWith: "Michael Doherty"
 technology: "OpenFrameworks"
-frontImageUrl: "https://farm6.staticflickr.com/5521/14504321601_1aa4f870e2_o.png"
+frontImageUrl: "/images/projects/14504321601_1aa4f870e2_o.jpg"
 ---
 
 <div class="my-8 aspect-video w-full border border-neutral-300">
@@ -20,6 +20,6 @@ Latent Light Life was created with [Michael Doherty](http://neufuture.com/) in O
 
 <div class="my-8 grid gap-4 sm:grid-cols-2">
   <a href="https://www.flickr.com/photos/okinp/14326918798/" target="_blank" rel="noopener noreferrer" class="block border border-neutral-300">
-    <img src="https://live.staticflickr.com/3872/14326918798_ddacfed1db_c.jpg" width="780" height="520" alt="IMG_2294" loading="lazy" class="h-auto w-full" />
+    <img src="/images/projects/14326918798_ddacfed1db_c.jpg" width="780" height="520" alt="IMG_2294" loading="lazy" class="h-auto w-full" />
   </a>
 </div>

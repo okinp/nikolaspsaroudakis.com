@@ -3,7 +3,7 @@ title: "NOVIY Tables"
 date: 2010-08-31
 madeWith: "Potion"
 technology: "C++, OpenGL, PoCode"
-frontImageUrl: "https://farm6.staticflickr.com/5571/14506361334_38b5e43cd5_o.png"
+frontImageUrl: "/images/projects/14506361334_38b5e43cd5_o.jpg"
 ---
 
 <div class="my-8 aspect-video w-full border border-neutral-300">
@@ -31,9 +31,9 @@ More info about the project can be found in Potion's [website](http://www.potion
 
 <div class="my-8 grid gap-4 sm:grid-cols-2">
   <a href="https://www.flickr.com/photos/okinp/14326840320/" target="_blank" rel="noopener noreferrer" class="block border border-neutral-300">
-    <img src="https://live.staticflickr.com/3905/14326840320_631c21bac3_c.jpg" width="780" height="439" alt="5888581947_b807c85d5e_o" loading="lazy" class="h-auto w-full" />
+    <img src="/images/projects/14326840320_631c21bac3_c.jpg" width="780" height="439" alt="5888581947_b807c85d5e_o" loading="lazy" class="h-auto w-full" />
   </a>
   <a href="https://www.flickr.com/photos/okinp/14533614543/" target="_blank" rel="noopener noreferrer" class="block border border-neutral-300">
-    <img src="https://live.staticflickr.com/3894/14533614543_7e0630133e_c.jpg" width="780" height="439" alt="5888584011_dc631ed19a_o" loading="lazy" class="h-auto w-full" />
+    <img src="/images/projects/14533614543_7e0630133e_c.jpg" width="780" height="439" alt="5888584011_dc631ed19a_o" loading="lazy" class="h-auto w-full" />
   </a>
 </div>

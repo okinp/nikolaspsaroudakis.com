@@ -2,7 +2,7 @@
 title: "People Watching +"
 date: 2010-05-01
 madeWith: "Rune Madsen, Scott Wayne Indiana, Nien Lam"
-frontImageUrl: "https://farm8.staticflickr.com/7519/16314167836_a0952e0799_o.jpg"
+frontImageUrl: "/images/projects/16314167836_a0952e0799_o.jpg"
 ---
 
 <div class="my-8 aspect-video w-full border border-neutral-300">

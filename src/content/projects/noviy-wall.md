@@ -3,12 +3,12 @@ title: "Franco-Russian Poster Wall"
 date: 2010-08-30
 madeWith: "Potion"
 technology: "C++, OpenGL, PoCode"
-frontImageUrl: "https://farm6.staticflickr.com/5528/14507713505_a5364ee96a_o.png"
+frontImageUrl: "/images/projects/14507713505_a5364ee96a_o.jpg"
 ---
 
 <div class="my-8 grid gap-4 sm:grid-cols-2">
   <a href="https://www.flickr.com/photos/okinp/14533610033/" target="_blank" rel="noopener noreferrer" class="block border border-neutral-300">
-    <img src="https://live.staticflickr.com/3873/14533610033_b2743a2b3a_c.jpg" width="780" height="439" alt="5888574035_217db37537_o" loading="lazy" class="h-auto w-full" />
+    <img src="/images/projects/14533610033_b2743a2b3a_c.jpg" width="780" height="439" alt="5888574035_217db37537_o" loading="lazy" class="h-auto w-full" />
   </a>
 </div>
 
@@ -33,9 +33,9 @@ More info about the project can be found in Potion's [website](http://www.potion
 
 <div class="my-8 grid gap-4 sm:grid-cols-2">
   <a href="https://www.flickr.com/photos/okinp/14326922018/" target="_blank" rel="noopener noreferrer" class="block border border-neutral-300">
-    <img src="https://live.staticflickr.com/5568/14326922018_b9d43a064d_c.jpg" width="780" height="439" alt="5889142592_3623df5383_o" loading="lazy" class="h-auto w-full" />
+    <img src="/images/projects/14326922018_b9d43a064d_c.jpg" width="780" height="439" alt="5889142592_3623df5383_o" loading="lazy" class="h-auto w-full" />
   </a>
   <a href="https://www.flickr.com/photos/okinp/14533612513/" target="_blank" rel="noopener noreferrer" class="block border border-neutral-300">
-    <img src="https://live.staticflickr.com/5582/14533612513_1392cc8928_c.jpg" width="780" height="439" alt="5889143382_30da4c4a72_o" loading="lazy" class="h-auto w-full" />
+    <img src="/images/projects/14533612513_1392cc8928_c.jpg" width="780" height="439" alt="5889143382_30da4c4a72_o" loading="lazy" class="h-auto w-full" />
   </a>
 </div>

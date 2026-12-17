@@ -3,7 +3,7 @@ title: "de:formed"
 date: 2010-11-14
 madeWith: "Tamar Ziv"
 technology: "OpenFrameworks"
-frontImageUrl: "https://farm4.staticflickr.com/3904/14503819321_d26a661d93_o_d.png"
+frontImageUrl: "/images/projects/14503819321_d26a661d93_o_d.jpg"
 ---
 
 <div class="my-8 aspect-video w-full border border-neutral-300">
@@ -18,12 +18,12 @@ de:formed is a collaborative project with [Tamar Ziv](http://www.tamarziv.com/).
 
 <div class="my-8 grid gap-4 sm:grid-cols-2">
   <a href="https://www.flickr.com/photos/okinp/14326929888/" target="_blank" rel="noopener noreferrer" class="block border border-neutral-300">
-    <img src="https://live.staticflickr.com/2929/14326929888_d7b8edf02c_c.jpg" width="780" height="398" alt="03" loading="lazy" class="h-auto w-full" />
+    <img src="/images/projects/14326929888_d7b8edf02c_c.jpg" width="780" height="398" alt="03" loading="lazy" class="h-auto w-full" />
   </a>
   <a href="https://www.flickr.com/photos/okinp/14512408122/" target="_blank" rel="noopener noreferrer" class="block border border-neutral-300">
-    <img src="https://live.staticflickr.com/3868/14512408122_1a19e17b1c_c.jpg" width="780" height="400" alt="08" loading="lazy" class="h-auto w-full" />
+    <img src="/images/projects/14512408122_1a19e17b1c_c.jpg" width="780" height="400" alt="08" loading="lazy" class="h-auto w-full" />
   </a>
   <a href="https://www.flickr.com/photos/okinp/14533626693/" target="_blank" rel="noopener noreferrer" class="block border border-neutral-300">
-    <img src="https://live.staticflickr.com/2904/14533626693_30d9e0ced2_c.jpg" width="780" height="404" alt="07" loading="lazy" class="h-auto w-full" />
+    <img src="/images/projects/14533626693_30d9e0ced2_c.jpg" width="780" height="404" alt="07" loading="lazy" class="h-auto w-full" />
   </a>
 </div>

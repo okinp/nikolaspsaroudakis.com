@@ -8,7 +8,7 @@ const projects = defineCollection({
     date: z.coerce.date(),
     madeWith: z.string().optional(),
     technology: z.string().optional(),
-    frontImageUrl: z.string().url(),
+    frontImageUrl: z.string(),
   }),
 });
 

@@ -3,7 +3,7 @@ title: "SCAD Museum of Art: Table"
 date: 2012-02-09
 madeWith: "Pentagram"
 technology: "C++, OpenGL, Cinder"
-frontImageUrl: "https://farm4.staticflickr.com/3916/14489867282_ce93833abc_o.png"
+frontImageUrl: "/images/projects/14489867282_ce93833abc_o.jpg"
 ---
 
 <div class="my-8 aspect-video w-full border border-neutral-300">
@@ -26,12 +26,12 @@ Detailed information can be found in the original project [page](http://new.pent
 
 <div class="my-8 grid gap-4 sm:grid-cols-2">
   <a href="https://www.flickr.com/photos/okinp/14513524575/" target="_blank" rel="noopener noreferrer" class="block border border-neutral-300">
-    <img src="https://live.staticflickr.com/5556/14513524575_a412865eb5_c.jpg" width="780" height="520" alt="IMG_0552" loading="lazy" class="h-auto w-full" />
+    <img src="/images/projects/14513524575_a412865eb5_c.jpg" width="780" height="520" alt="IMG_0552" loading="lazy" class="h-auto w-full" />
   </a>
   <a href="https://www.flickr.com/photos/okinp/14490421286/" target="_blank" rel="noopener noreferrer" class="block border border-neutral-300">
-    <img src="https://live.staticflickr.com/3842/14490421286_d97250d91e_c.jpg" width="780" height="520" alt="IMG_0846" loading="lazy" class="h-auto w-full" />
+    <img src="/images/projects/14490421286_d97250d91e_c.jpg" width="780" height="520" alt="IMG_0846" loading="lazy" class="h-auto w-full" />
   </a>
   <a href="https://www.flickr.com/photos/okinp/14326926369/" target="_blank" rel="noopener noreferrer" class="block border border-neutral-300">
-    <img src="https://live.staticflickr.com/3896/14326926369_83d32937b2_c.jpg" width="780" height="520" alt="IMG_0080" loading="lazy" class="h-auto w-full" />
+    <img src="/images/projects/14326926369_83d32937b2_c.jpg" width="780" height="520" alt="IMG_0080" loading="lazy" class="h-auto w-full" />
   </a>
 </div>
